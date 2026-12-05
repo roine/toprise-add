@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6MVZV66D93.app.toprise", "6MVZV66D93.com.tickd.app.dev"],
+        "components": [{ "/": "*" }]
+      }
+    ]
+  }
+}
